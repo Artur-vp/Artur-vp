@@ -1,6 +1,9 @@
 ## Olá, eu sou o Artur 👋
 
-Desenvolvedor full-stack em TypeScript. Gosto de construir software para quem está longe da tecnologia: criadores de gado no curral, equipes que ainda controlam tudo em papel e planilha.
+Software Engineer no TRIL Lab e estudante de Ciência de Dados e Inteligência Artificial na UFPB. Experiência na
+construção de produtos completos, web e mobile, do front-end ao banco de dados e à infraestrutura, com
+TypeScript, React e PostgreSQL. Base em Python, análise de dados e aprendizado de máquina. Inglês avançado
+(certificado) e aprendizado técnico contínuo por meio de certificações globais de alto nível.
 
 ### 🔨 No que estou trabalhando
 
